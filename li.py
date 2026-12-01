@@ -1,4 +1,4 @@
-from sklearn.datasets import load_iris
+from sklearn.datasets import load_iris 
 
 iris = load_iris(as_frame=True)
 rnd_clf = RandomForestClassifier(n_estimators=500, random_state=42)
